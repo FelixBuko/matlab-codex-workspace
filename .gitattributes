@@ -1,0 +1,19 @@
+# Text erkennen und im Repository mit LF speichern
+* text=auto
+
+# MATLAB-Quellcode, textbasierte Modelle und Projektdokumentation
+*.m text eol=lf
+*.mdl text eol=lf
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binärformate von MATLAB und Simulink
+*.slx binary
+*.slxp binary
+*.sldd binary
+*.mlx binary
+*.mlapp binary
+*.mat binary
+*.fig binary
+*.mldatx binary
