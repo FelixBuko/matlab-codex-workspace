@@ -1,0 +1,13 @@
+# MATLAB- und Simulink-Sicherungsdateien
+*.asv
+*.autosave
+
+# Simulink-Cache, Codegenerierung und Kompilate
+slprj/
+*_rtw/
+*.slxc
+*.mex*
+
+# Erzeugte Ergebnisse
+/results/*
+!/results/.gitkeep
